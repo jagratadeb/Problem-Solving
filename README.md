@@ -130,6 +130,7 @@ Optimize
 | [0066-plus-one](https://github.com/jagratadeb/Problem-Solving/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/jagratadeb/Problem-Solving/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/jagratadeb/Problem-Solving/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/jagratadeb/Problem-Solving/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/jagratadeb/Problem-Solving/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/jagratadeb/Problem-Solving/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/jagratadeb/Problem-Solving/tree/master/0509-fibonacci-number) |
@@ -214,6 +215,7 @@ Optimize
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/jagratadeb/Problem-Solving/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/jagratadeb/Problem-Solving/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/jagratadeb/Problem-Solving/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/jagratadeb/Problem-Solving/tree/master/0509-fibonacci-number) |
@@ -232,6 +234,7 @@ Optimize
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/jagratadeb/Problem-Solving/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/jagratadeb/Problem-Solving/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
 
