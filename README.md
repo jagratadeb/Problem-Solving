@@ -66,6 +66,7 @@ Optimize
 | [0283-move-zeroes](https://github.com/jagratadeb/Problem-Solving/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/jagratadeb/Problem-Solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/jagratadeb/Problem-Solving/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0485-max-consecutive-ones](https://github.com/jagratadeb/Problem-Solving/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/jagratadeb/Problem-Solving/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/jagratadeb/Problem-Solving/tree/master/0560-subarray-sum-equals-k) |
