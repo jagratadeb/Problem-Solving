@@ -241,6 +241,22 @@ Optimize
 | ------- |
 | [0231-power-of-two](https://github.com/jagratadeb/Problem-Solving/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/jagratadeb/Problem-Solving/tree/master/0342-power-of-four) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/jagratadeb/Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/jagratadeb/Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/jagratadeb/Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/jagratadeb/Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
 
 ## 🛠️ Automation
