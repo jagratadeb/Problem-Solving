@@ -71,6 +71,7 @@ Optimize
 | [0525-contiguous-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/jagratadeb/Problem-Solving/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/jagratadeb/Problem-Solving/tree/master/0724-find-pivot-index) |
+| [0912-sort-an-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0912-sort-an-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/jagratadeb/Problem-Solving/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0986-interval-list-intersections](https://github.com/jagratadeb/Problem-Solving/tree/master/0986-interval-list-intersections) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/jagratadeb/Problem-Solving/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -151,6 +152,7 @@ Optimize
 | [0242-valid-anagram](https://github.com/jagratadeb/Problem-Solving/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/jagratadeb/Problem-Solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/jagratadeb/Problem-Solving/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0912-sort-an-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0912-sort-an-array) |
 ## Quicksort
 |  |
 | ------- |
@@ -257,6 +259,30 @@ Optimize
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/jagratadeb/Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/jagratadeb/Problem-Solving/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
 
 ## 🛠️ Automation
